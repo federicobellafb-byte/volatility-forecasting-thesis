@@ -21,7 +21,7 @@ out of sample.
 | `SP500.ipynb` | S&P 500: data cleaning, RR, DV and WV estimators, estimator tests, in-sample and out-of-sample forecasts with HAR, log-HAR, HARQ, SHAR and LHAR, and tests comparing the models |
 | `HAR-MKT-FINAL.ipynb` | Five large US stocks: same estimators, in-sample and out-of-sample forecasts with HAR, HAR-MKT and their variations, and tests |
 | `HAR-MKT.ipynb` | Earlier version focused only on JPMorgan, with a more detailed analysis |
-| `Tesi.Magistrale.Federico.Bella.pdf` | The thesis, with the theory and all results |
+| `Tesi.Magistrale.Bella.Federico.pdf` | The thesis, with the theory and all results |
 
 ## Data
 
